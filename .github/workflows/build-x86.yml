@@ -1,18 +1,7 @@
 name: Build OpenWrt x86_64 (VMware/Hyper-V)
 
 on:
-  push:
-    branches:
-      - main
-    paths:
-      - '.github/workflows/build-x86.yml'
-      - 'files/**'
-      - 'script.sh'
-      - 'config-x86.sh'
   workflow_dispatch:
-  schedule:
-    # 每 3 天检测一次上游更新（UTC 20:00 = 北京时间次日 04:00），与 N1 版同时触发
-    - cron: 0 20 */3 * *
 
 env:
   REPO_URL: https://github.com/coolsnowwolf/lede
